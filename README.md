@@ -1,7 +1,3 @@
-Here's a professional **README** draft for your **Smart Will – Decentralized Digital Inheritance Protocol**:
-
----
-
 # Smart Will – Decentralized Digital Inheritance Protocol
 
 Secure, automated digital asset inheritance on the **Stacks blockchain**, featuring **multi-signature guardians**, **time-lock execution**, and **automated STX transfers**.
@@ -162,7 +158,3 @@ Use [Clarinet](https://github.com/hirosystems/clarinet) or a Stacks testnet wall
 ## 📜 License
 
 This project is licensed under the **MIT License**.
-
----
-
-Would you like me to tailor this README for **GitHub formatting** (with badges, table of contents, or contribution guidelines)?
